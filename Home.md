@@ -33,7 +33,7 @@ API & 환경 설정 | 로컬 개발환경 세팅, 환경변수
 
 ## ⚡ 빠른 링크
 
-- 📋 [[Issues](https://claude.ai/issues)](../../issues) · [[Pull Requests](https://claude.ai/pulls)](../../pulls) · [[Projects (Kanban)](https://claude.ai/projects)](../../projects)
+- 📋 [[Issues](https://github.com/AI-G2B/koneps_ai_project/issues)] · [[Pull Requests](https://claude.ai/pulls)](../../pulls) · [[Projects (Kanban)](https://claude.ai/projects)](../../projects)
 - 🗂️ `main` ← `develop` ← `feature/*` 브랜치 전략
 - 📅 중간발표: **2026년 5월 초**
 
