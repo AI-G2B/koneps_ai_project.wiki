@@ -3,13 +3,14 @@
 <p>팀 <strong>최강제곱</strong> | 협력기업 <strong>㈜넥스트아이앤아이</strong> | 중간발표 <strong>2026년 5월 초</strong></p>
 </blockquote>
 <hr>
-<h2> Wiki 목차</h2>
+<h2>Wiki 목차</h2>
 
 문서 | 설명
 -- | --
 Home | 팀 협업 가이드 및 프로젝트 컨벤션 ← 현재 페이지
 GitHub-Projects-and-Issue-PR-Guide | Projects · Issue · PR 사용 가이드
 Branch-Commit-PR-Convention | 브랜치 전략 · 커밋 메시지 · PR 작성
+AI-Common-Prompt | AI 도구 공통 프롬프트 (팀 컨벤션 기반)
 
 </body></html># AI 기반 나라장터 입찰 분석 플랫폼 - 팀 협업 가이드
 
@@ -17,13 +18,14 @@ Branch-Commit-PR-Convention | 브랜치 전략 · 커밋 메시지 · PR 작성
 
 ---
 
-## - Wiki 목차
+## Wiki 목차
 
 | 문서 | 설명 |
 |------|------|
 | [[Home](https://claude.ai/chat/Home)](Home) | 팀 협업 가이드 및 프로젝트 컨벤션 ← 현재 페이지 |
 | [[GitHub-Projects-and-Issue-PR-Guide](https://claude.ai/chat/GitHub-Projects-and-Issue-PR-Guide)](GitHub-Projects-and-Issue-PR-Guide) | Projects · Issue · PR 사용 가이드 |
 | [[Branch-Commit-PR-Convention](https://claude.ai/chat/Branch-Commit-PR-Convention)](Branch-Commit-PR-Convention) | 브랜치 전략 · 커밋 메시지 · PR 작성 |
+| [[AI-Common-Prompt](https://claude.ai/chat/AI-Common-Prompt)](AI-Common-Prompt) | AI 도구 공통 프롬프트 (팀 컨벤션 기반) |
 
 ---
 
@@ -58,7 +60,7 @@ Branch-Commit-PR-Convention | 브랜치 전략 · 커밋 메시지 · PR 작성
 
 ---
 
-## - 커밋 및 문서화 규칙
+## 커밋 및 문서화 규칙
 
 ### 커밋 메시지 컨벤션
 커밋 메시지는 아래 형식을 **반드시** 준수합니다:
