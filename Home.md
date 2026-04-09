@@ -41,7 +41,7 @@ AI-Common-Prompt | AI 도구 공통 프롬프트 (팀 컨벤션 기반)
 - `develop` : 팀원 간 통합 개발 브랜치
 - `feature/*`, `fix/*` 등 : 개인 작업 브랜치
 
-> 자세한 브랜치 네이밍 규칙은 → [[Branch-Commit-PR-Convention](https://claude.ai/chat/Branch-Commit-PR-Convention)](Branch-Commit-PR-Convention)
+> 자세한 브랜치 네이밍 규칙은 → [[Branch-Commit-PR-Convention](https://github.com/AI-G2B/koneps_ai_project/wiki/Git%E2%80%90flow-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B5%AC%EC%A1%B0)]
 
 ### PR 기반 개발 원칙
 - **최소 하루 1회** PR을 작성하는 것을 목표로 합니다
@@ -76,7 +76,7 @@ Fix: 입찰 마감일 파싱 오류 수정 (#15)
 Docs: README 로컬 실행 방법 업데이트 (#3)
 ```
 
-> 전체 태그 종류 → [[Branch-Commit-PR-Convention](https://claude.ai/chat/Branch-Commit-PR-Convention)](Branch-Commit-PR-Convention)
+> 전체 태그 종류 → [[Branch-Commit-PR-Convention](https://github.com/AI-G2B/koneps_ai_project/wiki/Git%E2%80%90flow-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B5%AC%EC%A1%B0)]
 
 ### 코드 주석 활용
 - **복잡한 로직**이나 **AI 프롬프트 구조**에는 반드시 주석을 작성합니다
