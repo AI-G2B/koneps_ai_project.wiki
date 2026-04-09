@@ -127,6 +127,10 @@ notices 테이블에 ISP/ISMP 여부를 구분하는 컬럼을 추가한다.
 <li><strong>PR 본문</strong>: 아래 템플릿 반드시 작성</li>
 </ul>
 <h3>PR 템플릿</h3>
+<blockquote>
+<p>📁 이 내용은 저장소의 <code>.github/PULL_REQUEST_TEMPLATE.md</code> 파일에 저장되어 있습니다.<br>
+PR 생성 시 자동으로 아래 양식이 채워지므로 별도로 복사할 필요 없습니다.</p>
+</blockquote>
 <pre><code class="language-markdown">## 📌 관련 이슈
 closes #이슈번호
 
