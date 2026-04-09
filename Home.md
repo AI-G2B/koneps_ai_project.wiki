@@ -22,10 +22,10 @@ AI-Common-Prompt | AI 도구 공통 프롬프트 (팀 컨벤션 기반)
 
 | 문서 | 설명 |
 |------|------|
-| [[Home](https://claude.ai/chat/Home)](Home) | 팀 협업 가이드 및 프로젝트 컨벤션 ← 현재 페이지 |
-| [[GitHub-Projects-and-Issue-PR-Guide](https://claude.ai/chat/GitHub-Projects-and-Issue-PR-Guide)](GitHub-Projects-and-Issue-PR-Guide) | Projects · Issue · PR 사용 가이드 |
-| [[Branch-Commit-PR-Convention](https://claude.ai/chat/Branch-Commit-PR-Convention)](Branch-Commit-PR-Convention) | 브랜치 전략 · 커밋 메시지 · PR 작성 |
-| [[AI-Common-Prompt](https://claude.ai/chat/AI-Common-Prompt)](AI-Common-Prompt) | AI 도구 공통 프롬프트 (팀 컨벤션 기반) |
+| [[Home](https://github.com/AI-G2B/koneps_ai_project/wiki)] | 팀 협업 가이드 및 프로젝트 컨벤션 ← 현재 페이지 |
+| [[GitHub-Projects-and-Issue-PR-Guide](https://github.com/AI-G2B/koneps_ai_project/wiki/Projects-%C2%B7-Issue-%C2%B7-PR-%EA%B0%80%EC%9D%B4%EB%93%9C)]| Projects · Issue · PR 사용 가이드 |
+| [[Branch-Commit-PR-Convention](https://github.com/AI-G2B/koneps_ai_project/wiki/Git%E2%80%90flow-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B5%AC%EC%A1%B0)] | 브랜치 전략 · 커밋 메시지 · PR 작성 |
+| [[AI-Common-Prompt](https://github.com/AI-G2B/koneps_ai_project/wiki/AI-%EA%B3%B5%ED%86%B5-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-(%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B8%B0%EB%B0%98))] | AI 도구 공통 프롬프트 (팀 컨벤션 기반) |
 
 ---
 
